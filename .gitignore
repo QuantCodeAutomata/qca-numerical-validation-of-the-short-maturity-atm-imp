@@ -1,0 +1,24 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.env
+.venv
+venv/
+*.parquet
+*.log
+.pytest_cache/
+.mypy_cache/
+*.DS_Store
+# Raw data dumps — never commit exploratory API output
+/data/*.csv
+/data/*.json
+# Keep results directory deliverables (plots, tables, markdown)
+!results/*.csv
+!results/*.png
+!results/*.json
+!results/*.md
